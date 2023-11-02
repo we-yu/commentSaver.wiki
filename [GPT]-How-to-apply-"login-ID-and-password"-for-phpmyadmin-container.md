@@ -29,4 +29,4 @@ $cfg['Servers'][$i]['password'] = getenv('PMA_PASSWORD') ? getenv('PMA_PASSWORD'
 docker restart phpmyadmin
 ```
 
-これで、http://54.255.145.116:18081/ にアクセスすると、phpMyAdminのログイン画面が表示され、ユーザー名とパスワードの入力を求められるはずです。
+これで、http://xxxxx:port/ にアクセスすると、phpMyAdminのログイン画面が表示され、ユーザー名とパスワードの入力を求められるはずです。
